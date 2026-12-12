@@ -10,7 +10,9 @@ dotnet run --project Tool.csproj -- 12.30 0.70
 13.00
 ```
 
-The command accepts two non-exponential amounts and prints their exact sum with two decimal places.
+## How it works
+
+money splits each input at the decimal point, turns the whole and fractional parts into an integer number of cents, adds the two integers, and formats the result with two decimal places. Keeping the calculation in cents avoids the rounding surprises that come from binary floating point for ordinary money values.
 
 ```
 dotnet run --project tests/tests.csproj
@@ -18,4 +20,4 @@ dotnet run --project tests/tests.csproj
 
 .NET 8 and the base class library only.
 
-What is not built yet is in [ROADMAP.md](ROADMAP.md): Currency codes, thousands separators, and accounting-format negatives.
+Further work is tracked in [ROADMAP.md](ROADMAP.md).
