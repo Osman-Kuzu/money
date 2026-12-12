@@ -1,0 +1,1 @@
+using System; class Test { static void Main(){if(Money.ParseCents("12.30")+Money.ParseCents("0.70")!=1300)throw new Exception("sum");if(Money.FormatCents(-5)!="-0.05")throw new Exception("format");Console.WriteLine("money test passed");} }

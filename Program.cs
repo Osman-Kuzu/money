@@ -1,0 +1,1 @@
+using System; class Program { static int Main(string[] a){if(a.Length!=2)return 2;Console.WriteLine(Money.FormatCents(Money.ParseCents(a[0])+Money.ParseCents(a[1])));return 0;} }
